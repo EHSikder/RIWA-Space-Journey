@@ -1,0 +1,11 @@
+import { NodeIO } from '@gltf-transform/core';
+const io = new NodeIO();
+const doc = await io.read(process.argv[2]);
+const root = doc.getRoot();
+console.log('meshes', root.listMeshes().map((m) => `${m.getName()} prims=${m.listPrimitives().length} verts=${m.listPrimitives().reduce((s, p) => s + p.getAttribute('POSITION').getCount(), 0)}`));
+console.log('materials', root.listMaterials().map((m) => `${m.getName()} ${m.getBaseColorFactor().map((x) => x.toFixed(2))}`));
+console.log('skins', root.listSkins().map((s) => `${s.getName()} joints=${s.listJoints().length}`));
+console.log('joints', root.listSkins()[0]?.listJoints().map((j) => j.getName()).join(', '));
+console.log('anims', root.listAnimations().length, root.listAnimations().map((a) => a.getName()).join(' | '));
+const nodes = root.listNodes().filter((n) => n.getMesh());
+console.log('mesh nodes', nodes.map((n) => `${n.getName()} s=${n.getScale()} t=${n.getTranslation()}`));

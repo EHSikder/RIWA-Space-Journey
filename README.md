@@ -113,6 +113,12 @@ tests/              model, physics, coverage, build, flight, crew, team and serv
 | Instruments | `src/studio/model/instruments.ts` |
 | Missions, requirements, reference designs | `src/studio/model/scenarios.ts` |
 
+## The full project
+
+This game grew out of a bigger one. [full-game/](full-game/) is the whole project end to end: this studio plus the crewed 3D lunar campaign, where you walk an integration centre, build an Orion-class spacecraft by hand, run its tests, stack it on a rocket, fly launch day and a 6-DOF ascent, then fly to the Moon from a glass cockpit and deliver a far-side relay. Its own README says how to run it.
+
+The version we entered in Space Apps 2026 is the one at the top of this repository, tagged `space-apps-2026`.
+
 ## Licence, sources and AI use
 
 - **Licence:** Apache License 2.0, see [LICENSE](LICENSE).

@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "riwa-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "hackathon-server",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["hackathon/server/index.mjs"],
+      "port": 5173
+    },
+    {
+      "name": "hackathon-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "hackathon", "run", "dev", "--", "--port", "5174", "--strictPort"],
+      "port": 5174
+    }
+  ]
+}

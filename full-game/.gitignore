@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw NASA source assets are large (up to 285 MB); the converted textures in public/assets are committed.
+# Re-create them with scripts/build_textures.py.
+assets-incoming/

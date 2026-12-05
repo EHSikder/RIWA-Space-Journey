@@ -1,0 +1,5 @@
+numpy>=2.4
+pillow>=12.0
+tifffile>=2026.9
+imagecodecs>=2026.10
+OpenEXR>=3.5

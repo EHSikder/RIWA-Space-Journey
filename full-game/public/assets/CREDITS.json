@@ -1,0 +1,139 @@
+{
+  "source": "Poly Haven (https://polyhaven.com)",
+  "license": "CC0 1.0",
+  "textures": [
+    {
+      "id": "smooth_concrete_floor",
+      "url": "https://polyhaven.com/a/smooth_concrete_floor",
+      "resolution": "2k"
+    },
+    {
+      "id": "dirty_carpet",
+      "url": "https://polyhaven.com/a/dirty_carpet",
+      "resolution": "1k"
+    },
+    {
+      "id": "rubber_tiles",
+      "url": "https://polyhaven.com/a/rubber_tiles",
+      "resolution": "1k"
+    },
+    {
+      "id": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": "1k"
+    },
+    {
+      "id": "ceiling_interior",
+      "url": "https://polyhaven.com/a/ceiling_interior",
+      "resolution": "1k"
+    },
+    {
+      "id": "metal_plate",
+      "url": "https://polyhaven.com/a/metal_plate",
+      "resolution": "1k"
+    },
+    {
+      "id": "box_profile_metal_sheet",
+      "url": "https://polyhaven.com/a/box_profile_metal_sheet",
+      "resolution": "1k"
+    }
+  ],
+  "models": [
+    {
+      "id": "metal_office_desk",
+      "url": "https://polyhaven.com/a/metal_office_desk"
+    },
+    {
+      "id": "modern_arm_chair_01",
+      "url": "https://polyhaven.com/a/modern_arm_chair_01"
+    },
+    {
+      "id": "desk_lamp_arm_01",
+      "url": "https://polyhaven.com/a/desk_lamp_arm_01"
+    },
+    {
+      "id": "potted_plant_01",
+      "url": "https://polyhaven.com/a/potted_plant_01"
+    },
+    {
+      "id": "potted_plant_02",
+      "url": "https://polyhaven.com/a/potted_plant_02"
+    },
+    {
+      "id": "steel_frame_shelves_01",
+      "url": "https://polyhaven.com/a/steel_frame_shelves_01"
+    },
+    {
+      "id": "plastic_crate_01",
+      "url": "https://polyhaven.com/a/plastic_crate_01"
+    },
+    {
+      "id": "plastic_crate_02",
+      "url": "https://polyhaven.com/a/plastic_crate_02"
+    },
+    {
+      "id": "tool_cart",
+      "url": "https://polyhaven.com/a/tool_cart"
+    },
+    {
+      "id": "hand_truck",
+      "url": "https://polyhaven.com/a/hand_truck"
+    },
+    {
+      "id": "korean_fire_extinguisher_01",
+      "url": "https://polyhaven.com/a/korean_fire_extinguisher_01"
+    },
+    {
+      "id": "WetFloorSign_01",
+      "url": "https://polyhaven.com/a/WetFloorSign_01"
+    },
+    {
+      "id": "binder_notebook",
+      "url": "https://polyhaven.com/a/binder_notebook"
+    },
+    {
+      "id": "clipboard",
+      "url": "https://polyhaven.com/a/clipboard"
+    },
+    {
+      "id": "office_notepads",
+      "url": "https://polyhaven.com/a/office_notepads"
+    },
+    {
+      "id": "stationery_supplies",
+      "url": "https://polyhaven.com/a/stationery_supplies"
+    },
+    {
+      "id": "classic_laptop",
+      "url": "https://polyhaven.com/a/classic_laptop"
+    },
+    {
+      "id": "CoffeeCart_01",
+      "url": "https://polyhaven.com/a/CoffeeCart_01"
+    },
+    {
+      "id": "security_camera_01",
+      "url": "https://polyhaven.com/a/security_camera_01"
+    },
+    {
+      "id": "metal_toolbox",
+      "url": "https://polyhaven.com/a/metal_toolbox"
+    },
+    {
+      "id": "industrial_storage_cart",
+      "url": "https://polyhaven.com/a/industrial_storage_cart"
+    },
+    {
+      "id": "overhead_crane",
+      "url": "https://polyhaven.com/a/overhead_crane"
+    },
+    {
+      "id": "mounted_fluorescent_lights",
+      "url": "https://polyhaven.com/a/mounted_fluorescent_lights"
+    },
+    {
+      "id": "drawer_cabinet",
+      "url": "https://polyhaven.com/a/drawer_cabinet"
+    }
+  ]
+}
